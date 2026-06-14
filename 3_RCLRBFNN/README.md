@@ -24,3 +24,6 @@ While standard Radial Basis Function Networks (RBFNNs) are excellent at static f
 Ensure you have Python installed, then install the numerical processing and plotting libraries:
 ```bash
 pip install -r requirements.txt
+
+# To run
+python train.py

@@ -24,3 +24,6 @@ The DRFLNN improves upon the conventional Functional Link Neural Network (FLNN) 
 Ensure you have Python installed, then set up your environment by installing the required numerical and plotting libraries:
 ```bash
 pip install -r requirements.txt
+
+# To run
+python train.py

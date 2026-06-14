@@ -30,3 +30,6 @@ $$C(k) = \alpha C(k-1) + H(k-1)$$
 Set up your environment by installing the required numerical computing and plotting libraries:
 ```bash
 pip install -r requirements.txt
+
+# To run
+python train.py
